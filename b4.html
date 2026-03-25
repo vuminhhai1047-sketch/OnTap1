@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <form id = "form">
+        <input type = "hidden" id = "studentId">
+        <input id = "name" type = "text" placeholder = "Tên sinh viên">
+        <input id = "age" type = "number" placeholder = "Tuổi">
+        <input id = "class" type = "text" placeholder = "Lớp (ví dụ: CNTT-12)">
+        <button id = "btn-addStudents">Thêm sinh viên</button>
+        <button id="btn-cancel" style="display: none;">Hủy</button>
+    </form>
+
+    <table border = "1">
+        <thead>
+            <tr>
+                <td>STT</td>
+                <td>Tên sinh viên</td>
+                <td>Tuổi</td>
+                <td>Lớp</td>
+                <td>Hành động</td>
+            </tr>
+        </thead>
+        <tbody id = "tbody">
+
+        </tbody>
+    </table>
+
+    <script src = "bannhap.js"></script>
+</body>
+</html>
